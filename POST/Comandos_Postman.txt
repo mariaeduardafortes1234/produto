@@ -1,0 +1,11 @@
+------------POST-----------
+http://127.0.0.1:5000/Produto
+---------------------------
+
+Body - raw - JSON
+
+{
+  "nome": "Dyson",
+  "categoria": "Eletrônico",
+  "preço":  6.595
+}
